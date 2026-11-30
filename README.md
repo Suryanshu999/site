@@ -1,4 +1,4 @@
-# GlobalWebDevs Agency Website
+# GlobalWebDevs Website
 
 A responsive React landing page for a web development agency, including services, selected work, process, and an enquiry form.
 
