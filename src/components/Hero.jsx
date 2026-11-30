@@ -29,7 +29,7 @@ export default function Hero() {
           <div className="absolute h-[390px] w-[530px] rotate-[-18deg] rounded-full border border-[#ded8ef]" />
           <div className="absolute h-[540px] w-[430px] rotate-[35deg] rounded-full border border-[#ded8ef]" />
           <div className="absolute z-20 h-[430px] w-[470px] rotate-[3deg] rounded-[18px] bg-[#202136] p-2.5 shadow-[0_35px_60px_rgba(70,57,120,.24)]">
-            <div className="flex h-[38px] items-center gap-1.5 px-2 text-[9px] text-[#aaaabd]"><i className="h-2 w-2 rounded-full bg-[#ef826f]" /><i className="h-2 w-2 rounded-full bg-[#ecc75d]" /><i className="h-2 w-2 rounded-full bg-[#75ba83]" /><span className="mx-auto">globalwebdevs.site/work</span></div>
+            <div className="flex h-[38px] items-center gap-1.5 px-2 text-[9px] text-[#aaaabd]"><i className="h-2 w-2 rounded-full bg-[#ef826f]" /><i className="h-2 w-2 rounded-full bg-[#ecc75d]" /><i className="h-2 w-2 rounded-full bg-[#75ba83]" /><span className="mx-auto"></span></div>
             <div className="relative h-[372px] overflow-hidden rounded-[10px] bg-gradient-to-br from-[#c9c1ee] to-[#816ac8] p-6">
               <div className="flex justify-between text-[11px] text-white"><b>globalwebdevs®</b><span>Menu +</span></div>
               <div className="absolute bottom-20 left-9 text-white"><small className="text-[9px] tracking-[.15em]">THE FUTURE OF</small><strong className="block text-5xl leading-[.92] tracking-[-3px]">Digital<br />possibility</strong></div>

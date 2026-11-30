@@ -31,7 +31,7 @@ export default function Contact() {
   }
 
   return (
-    <form ref={formRef} className="w-full rounded-2xl bg-white p-5 shadow-[0_25px_50px_rgba(82,69,130,.12)] md:p-8" action="https://formsubmit.co/suryanshu4705@gmail.com" method="POST" onSubmit={handleSubmit} data-reveal>
+    <form ref={formRef} className="w-full rounded-2xl bg-white p-5 shadow-[0_25px_50px_rgba(82,69,130,.12)] md:p-8" action="https://formsubmit.co/caf64d287fc7583fd54569d69383d472 " method="POST" onSubmit={handleSubmit} data-reveal>
       <input type="hidden" name="_subject" value="New GlobalWebDevs website enquiry" />
       <input type="hidden" name="_template" value="table" />
       <input type="hidden" name="_captcha" value="false" />
