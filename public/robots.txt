@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 User-agent: *
 Allow: /
 
 Sitemap: https://tekdevs.site/sitemap.xml
+=======
+User-agent: *
+Allow: /
+
+Sitemap: https://tekdevs.site/sitemap.xml
+>>>>>>> 775b170a2eee08e99f6666958b6256fdf890b66c
