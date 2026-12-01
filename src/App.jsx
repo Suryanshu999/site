@@ -26,6 +26,41 @@ function App() {
   useEffect(() => {
     const updateRoute = () => {
       const serviceMatch = window.location.hash.match(/^#service\/([a-z-]+)$/)
+      const descriptions = {
+        '#services': 'Explore website development, custom web apps, domain, hosting and AI integration services for growing Delhi NCR businesses.',
+        '#portfolio': 'View GlobalWebDevs website development and digital product projects for businesses across industries.',
+        '#about': 'Learn about GlobalWebDevs, a Delhi NCR website development company focused on strategy, design and dependable engineering.',
+        '#contact-us': 'Discuss your website or web application project with GlobalWebDevs. Request a free consultation.',
+      }
+      const titles = {
+        '#services': 'Website Development Services Delhi NCR | GlobalWebDevs',
+        '#portfolio': 'Website Development Portfolio | GlobalWebDevs',
+        '#about': 'About Our Delhi NCR Website Development Company | GlobalWebDevs',
+        '#contact-us': 'Contact a Delhi NCR Website Development Company | GlobalWebDevs',
+        '#privacy-policy': 'Privacy Policy | GlobalWebDevs',
+        '#terms-and-conditions': 'Terms and Conditions | GlobalWebDevs',
+      }
+      const serviceTitles = {
+        'web-development': 'Website Development in Delhi NCR',
+        'custom-web-apps': 'Custom Web Application Development',
+        'domain-purchase': 'Domain Purchase and Setup',
+        'hosting': 'Website Hosting Services',
+        'ai-integration': 'AI Integration for Websites and Apps',
+      }
+      let title = 'Best Delhi NCR Website Development Company | GlobalWebDevs'
+      let description = 'GlobalWebDevs is a Delhi NCR website development company creating fast, responsive and conversion-focused websites and digital products.'
+
+      if (serviceMatch) {
+        title = `${serviceTitles[serviceMatch[1]] || 'Website Development'} | GlobalWebDevs`
+      } else if (titles[window.location.hash]) {
+        title = titles[window.location.hash]
+      }
+      if (descriptions[window.location.hash]) description = descriptions[window.location.hash]
+
+      document.title = title
+      const descriptionMeta = document.querySelector('meta[name="description"]')
+      if (descriptionMeta) descriptionMeta.setAttribute('content', description)
+
       setServiceSlug(serviceMatch ? serviceMatch[1] : null)
       setShowServicesPage(window.location.hash === '#services')
       setShowPortfolioPage(window.location.hash === '#portfolio')
