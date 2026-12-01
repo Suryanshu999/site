@@ -1,9 +1,43 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import logo from '../assets/GlobalWebDevs Purple Logo.png'
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
-  const closeMenu = () => setMenuOpen(false)
+  const [servicesOpen, setServicesOpen] = useState(false)
+  const servicesRef = useRef(null)
+
+  useEffect(() => {
+    const handleOutsideClick = (event) => {
+      if (servicesRef.current && !servicesRef.current.contains(event.target)) {
+        setServicesOpen(false)
+      }
+    }
+
+    const handleEscape = (event) => {
+      if (event.key === 'Escape') setServicesOpen(false)
+    }
+
+    document.addEventListener('pointerdown', handleOutsideClick)
+    document.addEventListener('keydown', handleEscape)
+
+    return () => {
+      document.removeEventListener('pointerdown', handleOutsideClick)
+      document.removeEventListener('keydown', handleEscape)
+    }
+  }, [])
+
+  const closeMenu = () => {
+    setMenuOpen(false)
+    setServicesOpen(false)
+  }
+
+  const serviceLinks = [
+    ['Website Development', '#service/web-development'],
+    ['Custom Web Apps', '#service/custom-web-apps'],
+    ['Domain Purchase', '#service/domain-purchase'],
+    ['Hosting', '#service/hosting'],
+    ['AI Integration', '#service/ai-integration'],
+  ]
 
   return (
     <header className="sticky top-0 z-50 h-[84px] border-b border-[#15152a]/7 bg-[#fbfaf7]/95 backdrop-blur-xl">
@@ -11,11 +45,17 @@ export default function Navbar() {
         <a className="flex h-14 w-[220px] shrink-0 items-center md:h-16 md:w-[280px]" href="#top" aria-label="GlobalWebDevs home"><img className="h-full w-full object-contain object-left" src={logo} alt="GlobalWebDevs" /></a>
         <button className="grid h-11 w-11 place-items-center rounded-full text-2xl md:hidden" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="primary-navigation" aria-label="Toggle menu">☰</button>
         <div id="primary-navigation" className={`${menuOpen ? 'flex' : 'hidden'} absolute left-5 right-5 top-[76px] flex-col gap-1 rounded-2xl border border-[#dedde5] bg-white p-2.5 shadow-2xl md:static md:flex md:flex-row md:items-center md:gap-8 md:border-0 md:bg-transparent md:p-0 md:shadow-none`}>
-          {['Tech solutions', 'Our work', 'Process', 'About us'].map((item, index) => {
-            const href = ['#services', '#work', '#process', '#about'][index]
+          <div ref={servicesRef} className="relative flex flex-col md:flex-row md:items-center">
+            <button className="rounded-lg px-3 py-3 text-left text-sm font-semibold transition hover:text-[#7252d6] md:px-0 md:py-0" type="button" onClick={() => setServicesOpen((open) => !open)} aria-expanded={servicesOpen} aria-controls="services-dropdown">Services</button>
+            <div id="services-dropdown" className={`${servicesOpen ? 'flex' : 'hidden'} flex-col gap-1 py-2 md:absolute md:left-[-20px] md:top-[34px] md:w-[230px] md:rounded-xl md:border md:border-[#dedde5] md:bg-white md:p-2 md:shadow-xl`}>
+              {serviceLinks.map(([label, href]) => <a key={label} className="rounded-lg px-3 py-2.5 text-sm font-semibold hover:bg-[#f3efff] hover:text-[#7252d6]" href={href} onClick={closeMenu}>{label}</a>)}
+            </div>
+          </div>
+          {['Portfolio', 'About us', 'Contact us'].map((item, index) => {
+            const href = ['#portfolio', '#about', '#contact-us'][index]
             return <a key={item} className="rounded-lg px-3 py-3 text-sm font-semibold transition hover:text-[#7252d6] md:px-0 md:py-0" href={href} onClick={closeMenu}>{item}</a>
           })}
-          <a className="mt-1 rounded-full bg-[#15152a] px-5 py-3 text-center text-sm font-bold text-white md:mt-0" href="#contact" onClick={closeMenu}>Get in touch</a>
+          <a className="mt-1 rounded-full bg-[#15152a] px-5 py-3 text-center text-sm font-bold text-white md:mt-0" href="#contact-us" onClick={closeMenu}>Get in touch</a>
         </div>
       </nav>
     </header>

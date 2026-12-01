@@ -1,6 +1,6 @@
-# GlobalWebDevs Agency Website
+# GlobalWebDevs Company Website
 
-A responsive React landing page for a web development agency, including services, selected work, process, and an enquiry form.
+A responsive React landing page for a website development company, including services, top work, process, and an enquiry form.
 
 ## Run locally
 
@@ -16,4 +16,4 @@ npm run build
 ```
 
 The form currently provides a client-side confirmation. Connect the submit handler in `src/App.jsx` to your preferred form provider or API for production submissions.
-"# site" 
+"# site"

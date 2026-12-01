@@ -1,19 +1,24 @@
-import patwatoliImage from '../assets/image-1795709784704.png'
-import architectureImage from '../assets/Screenshot 2026-11-26 214351.png'
-import kitchenImage from '../assets/Screenshot 2026-11-26 214416.png'
-import commaImage from '../assets/Screenshot 2026-11-26 214451.png'
+import patwatoliPreview from '../assets/patwatoli-preview.png'
+import texasPreview from '../assets/texas-home-exteriors-preview.png'
+import cChargePreview from '../assets/c-charge-preview.png'
+import ctrlBooksPreview from '../assets/ctrlbooks-preview.png'
+import dimensionsPreview from '../assets/dimensionszkla-preview.png'
+import commaHomePreview from '../assets/commahome-preview.png'
 
 export const services = [
-  { icon: '✦', title: 'Websites that wow', text: 'Fast, memorable websites built around your brand and conversion goals.' },
-  { icon: '↗', title: 'Product design', text: 'Intuitive digital experiences that turn complex ideas into simple journeys.' },
-  { icon: '◫', title: 'Web applications', text: 'Secure, scalable products engineered with modern React technology.' },
+  { icon: '↗', title: 'Website development', text: 'Fast, secure and scalable websites built for performance and growth.' },
+  { icon: '◫', title: 'Custom web apps', text: 'Purpose-built applications engineered around your business workflows.' },
+  { icon: '☁', title: 'Domain & hosting', text: 'Domain setup, SSL, reliable hosting and ongoing maintenance support.' },
+  { icon: '✦', title: 'AI integration', text: 'AI assistants, automation and intelligent workflows integrated into your digital products.' },
 ]
 
 export const projects = [
-  { tag: 'AI Platform', title: 'Project 01', stat: 'View project', theme: 'violet', image: patwatoliImage, label: 'Multi-model AI platform' },
-  { tag: 'Lifestyle', title: 'Project 02', stat: 'View project', theme: 'peach', image: commaImage, label: 'Premium home & sleep website' },
-  { tag: 'Interior & Architecture', title: 'Project 03', stat: 'View project', theme: 'noir', image: kitchenImage, label: 'Luxury kitchen website' },
-  { tag: 'Architecture', title: 'Project 04', stat: 'View project', theme: 'coastal', image: architectureImage, label: 'Modern home & architecture website' },
+  { tag: 'AI Platform', title: 'Patwatoli AI', stat: 'Visit website', theme: 'violet', url: 'https://patwatoliai.com/', image: patwatoliPreview, label: 'Patwatoli AI' },
+  { tag: 'Construction', title: 'Texas Home Exteriors', stat: 'Visit website', theme: 'coastal', url: 'https://www.texashomeexteriors.com/', image: texasPreview, label: 'Texas Home Exteriors' },
+  { tag: 'Finance', title: 'C-Charge', stat: 'Visit website', theme: 'noir', url: 'https://c-charge.io/', image: cChargePreview, label: 'C-Charge' },
+  { tag: 'Business Platform', title: 'Ctrl Books', stat: 'Visit website', theme: 'peach', url: 'https://ctrlbooks.com/', image: ctrlBooksPreview, label: 'Ctrl Books' },
+  { tag: 'Glass & Architecture', title: 'Dimensions ZKLA', stat: 'Visit website', theme: 'coastal', url: 'https://dimensionszkla.com/', image: dimensionsPreview, label: 'Dimensions ZKLA' },
+  { tag: 'Real Estate', title: 'Comma Home', stat: 'Visit website', theme: 'emerald', url: 'https://www.commahome.com/', image: commaHomePreview, label: 'Comma Home' },
 ]
 
 export const processSteps = [

@@ -1,0 +1,49 @@
+uid=1_0 RootWebArea "maps.app.goo.gl" url="chrome-error://chromewebdata/"
+  uid=1_1 ignored
+    uid=1_2 ignored
+      uid=1_3 generic
+        uid=1_4 generic
+          uid=1_5 generic
+            uid=1_6 image
+            uid=1_7 generic
+              uid=1_8 heading "This site can’t be reached" level="1"
+                uid=1_9 StaticText "This site can’t be reached"
+                  uid=1_10 InlineTextBox "This site can’t be reached"
+              uid=1_11 strong
+                uid=1_12 StaticText "maps.app.goo.gl"
+                  uid=1_13 InlineTextBox "maps.app.goo.gl"
+              uid=1_14 StaticText " took too long to respond."
+                uid=1_15 InlineTextBox " took too long to respond."
+              uid=1_16 generic
+                uid=1_17 paragraph
+                  uid=1_18 StaticText "Try:"
+                    uid=1_19 InlineTextBox "Try:"
+                uid=1_20 list
+                  uid=1_21 listitem level="1"
+                    uid=1_22 ListMarker "• "
+                      uid=1_23 ignored
+                    uid=1_24 StaticText "Checking the connection"
+                      uid=1_25 InlineTextBox "Checking the connection"
+                  uid=1_26 listitem level="1"
+                    uid=1_27 ListMarker "• "
+                      uid=1_28 ignored
+                    uid=1_29 link "Checking the proxy and the firewall" url="chrome-error://chromewebdata/#buttons"
+                      uid=1_30 StaticText "Checking the proxy and the firewall"
+                        uid=1_31 InlineTextBox "Checking the proxy and the firewall"
+                  uid=1_32 listitem level="1"
+                    uid=1_33 ListMarker "• "
+                      uid=1_34 ignored
+                    uid=1_35 link "Running Windows Network Diagnostics" url="javascript:diagnoseErrors()"
+                      uid=1_36 StaticText "Running Windows Network Diagnostics"
+                        uid=1_37 InlineTextBox "Running Windows Network Diagnostics"
+              uid=1_38 generic
+                uid=1_39 StaticText "ERR_CONNECTION_TIMED_OUT"
+                  uid=1_40 InlineTextBox "ERR_CONNECTION_TIMED_OUT"
+          uid=1_41 generic
+            uid=1_42 generic
+              uid=1_43 button "Reload"
+                uid=1_44 StaticText "Reload"
+                  uid=1_45 InlineTextBox "Reload"
+            uid=1_46 button "Details"
+              uid=1_47 StaticText "Details"
+                uid=1_48 InlineTextBox "Details"

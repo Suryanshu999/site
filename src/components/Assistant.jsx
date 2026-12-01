@@ -1,0 +1,93 @@
+import { useEffect, useRef, useState } from 'react'
+
+const initialMessages = [
+  { role: 'assistant', text: 'Hi! I can help with our website development, custom app, AI, domain and hosting services.' },
+]
+
+const quickQuestions = ['What services do you offer?', 'How much does a website cost?', 'Can you integrate AI?', 'How do I start a project?']
+
+function getAnswer(question) {
+  const text = question.toLowerCase()
+
+  if (/hello|hi\b|hey/.test(text)) return 'Hello! Tell me what you are planning to build, and I will help you choose the right service.'
+  if (/ai|artificial intelligence|assistant|automation|chatbot/.test(text)) return 'We provide AI integration for chat assistants, business automation, document search and third-party AI APIs. We can connect approved business data and create secure workflows for your website or application.'
+  if (/domain|dns|ssl|email setup/.test(text)) return 'We help with domain name selection, purchase support, DNS configuration, SSL setup and domain connections. We can also guide you through professional email setup.'
+  if (/hosting|host|server|maintenance|backup/.test(text)) return 'We provide hosting setup, SSL, deployment and backup planning. Hosting requirements are selected based on your website or application, expected traffic and technical stack.'
+  if (/custom app|web app|portal|dashboard|application/.test(text)) return 'We build custom web applications such as dashboards, client portals, booking systems and internal tools. We can also integrate APIs and existing business systems.'
+  if (/cost|price|pricing|budget|quote/.test(text)) return 'Pricing depends on the number of pages or features, design needs, integrations, hosting and timeline. Use the contact form to share your requirements for a tailored quote.'
+  if (/time|timeline|long|duration|delivery/.test(text)) return 'A standard website usually takes several weeks. Custom applications or integrations may take longer based on scope, testing and third-party integrations.'
+  if (/website|web development|site|redesign|existing/.test(text)) return 'Our website development service includes custom responsive implementation, performance optimization, contact forms, integrations and SEO-ready structure. We can also improve or rebuild an existing website.'
+  if (/portfolio|project|work/.test(text)) return 'You can view top projects on the Portfolio page. We have work across AI platforms, lifestyle brands, interior design and architecture.'
+  if (/start|contact|consultation|hire|begin/.test(text)) return 'Use the Contact Us page to share your project, preferred service and phone number. We will review it and reply with clear next steps.'
+  if (/service|offer|provide/.test(text)) return 'We offer Website Development, Custom Web Apps, AI Integration, Domain Purchase and Hosting services.'
+
+  return 'Sorry, I do not have enough information to answer that question. Please call/message us at +91 7982764705 for direct assistance.'
+}
+
+export default function Assistant() {
+  const [open, setOpen] = useState(false)
+  const [input, setInput] = useState('')
+  const [messages, setMessages] = useState(initialMessages)
+  const messagesEndRef = useRef(null)
+
+  useEffect(() => {
+    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' })
+  }, [messages, open])
+
+  const sendMessage = (text) => {
+    const message = text.trim()
+    if (!message) return
+    setMessages((current) => [...current, { role: 'user', text: message }, { role: 'assistant', text: getAnswer(message) }])
+    setInput('')
+  }
+
+  const handleSubmit = (event) => {
+    event.preventDefault()
+    sendMessage(input)
+  }
+
+  return (
+    <div className="fixed bottom-4 right-4 z-[80] flex flex-col items-end sm:bottom-6 sm:right-6" aria-live="polite">
+      {open && (
+        <div className="mb-3 flex h-[520px] max-h-[calc(100vh-110px)] w-[calc(100vw-32px)] flex-col overflow-hidden rounded-[22px] border border-[#dedde5] bg-white shadow-[0_24px_70px_rgba(21,21,42,.22)] sm:w-[370px]">
+          <div className="flex items-center justify-between bg-[#171725] px-5 py-4 text-white">
+            <div className="flex items-center gap-3"><span className="relative grid h-10 w-10 place-items-center rounded-full bg-[#7252d6]"><img className="h-6 w-6 object-contain brightness-0 invert" src="/favicon.svg" alt="" /><span className="absolute bottom-0 right-0 h-3 w-3 rounded-full border-2 border-[#171725] bg-[#75ba83]" /></span><div><b className="block text-sm">GlobalWebDevs Assistant</b><small className="text-[11px] text-[#bbb8c8]">Online · Service support</small></div></div>
+            <button className="grid h-9 w-9 place-items-center rounded-full text-xl transition hover:bg-white/10" type="button" onClick={() => setOpen(false)} aria-label="Close assistant">×</button>
+          </div>
+
+          <div className="flex-1 overflow-y-auto px-4 py-4">
+            {messages.map((message, index) => (
+              <div className={`mb-3 flex ${message.role === 'user' ? 'justify-end' : 'justify-start'}`} key={`${message.role}-${index}`}>
+                <div className={`max-w-[86%] rounded-2xl px-4 py-3 text-sm leading-6 ${message.role === 'user' ? 'rounded-br-md bg-[#7252d6] text-white' : 'rounded-bl-md bg-[#f1eff7] text-[#4f4e60]'}`}>{message.text}</div>
+              </div>
+            ))}
+            {messages.length === 1 && (
+              <div className="mt-2 flex flex-wrap gap-2">
+                {quickQuestions.map((question) => <button className="rounded-full border border-[#dddde5] px-3 py-2 text-xs font-bold text-[#7252d6] transition hover:border-[#7252d6] hover:bg-[#f5f2ff]" type="button" key={question} onClick={() => sendMessage(question)}>{question}</button>)}
+              </div>
+            )}
+            <div ref={messagesEndRef} />
+          </div>
+
+          <form className="flex gap-2 border-t border-[#eceaf1] p-3" onSubmit={handleSubmit}>
+            <input className="min-w-0 flex-1 rounded-full border border-[#dedde5] px-4 py-3 text-sm outline-none focus:border-[#7252d6]" value={input} onChange={(event) => setInput(event.target.value)} placeholder="Ask about our services..." aria-label="Ask the assistant" />
+            <button className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-[#15152a] text-lg text-white transition hover:scale-105" type="submit" aria-label="Send message">↑</button>
+          </form>
+        </div>
+      )}
+
+      {!open && (
+        <button className="assistant-popup mb-3 mr-1 flex max-w-[260px] items-center gap-3 rounded-2xl border border-white/70 bg-white px-4 py-3 text-left shadow-[0_14px_40px_rgba(21,21,42,.16)]" type="button" onClick={() => setOpen(true)} aria-label="Open the assistant chat">
+          <span className="relative grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#7252d6]"><img className="h-5 w-5 object-contain brightness-0 invert" src="/favicon.svg" alt="" /><span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border-2 border-white bg-[#75ba83]" /></span>
+          <span><b className="block text-sm text-[#15152a]">Need help choosing a service?</b><small className="mt-0.5 block text-[11px] text-[#777589]">Ask our AI assistant</small></span>
+          <span className="ml-auto text-lg text-[#7252d6]">→</span>
+        </button>
+      )}
+
+      <button className="group relative grid h-16 w-16 place-items-center rounded-full bg-[#171725] text-white shadow-[0_16px_38px_rgba(21,21,42,.28)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_45px_rgba(114,82,214,.35)]" type="button" onClick={() => setOpen((current) => !current)} aria-label={open ? 'Close assistant' : 'Open assistant'} aria-expanded={open}>
+        <span className="absolute inset-2 rounded-full border border-white/15" />
+        {open ? <span className="text-2xl">×</span> : <img className="h-9 w-9 object-contain brightness-0 invert transition-transform duration-300 group-hover:scale-110" src="/favicon.svg" alt="AI assistant" />}
+      </button>
+    </div>
+  )
+}
