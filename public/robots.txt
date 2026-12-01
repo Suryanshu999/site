@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tekdevs.site/sitemap.xml
+Sitemap: https://globalwebdevs.com/sitemap.xml
