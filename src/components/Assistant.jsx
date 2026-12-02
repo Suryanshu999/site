@@ -84,10 +84,18 @@ export default function Assistant() {
         </button>
       )}
 
-      <button className="group relative grid h-16 w-16 place-items-center rounded-full bg-[#171725] text-white shadow-[0_16px_38px_rgba(21,21,42,.28)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_45px_rgba(114,82,214,.35)]" type="button" onClick={() => setOpen((current) => !current)} aria-label={open ? 'Close assistant' : 'Open assistant'} aria-expanded={open}>
-        <span className="absolute inset-2 rounded-full border border-white/15" />
-        {open ? <span className="text-2xl">×</span> : <img className="h-9 w-9 object-contain brightness-0 invert transition-transform duration-300 group-hover:scale-110" src="/favicon.svg" alt="AI assistant" />}
-      </button>
+      <div className="flex gap-2">
+        <button className="group relative grid h-16 w-16 place-items-center rounded-full bg-[#171725] text-white shadow-[0_16px_38px_rgba(21,21,42,.28)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_45px_rgba(114,82,214,.35)]" type="button" onClick={() => setOpen((current) => !current)} aria-label={open ? 'Close assistant' : 'Open assistant'} aria-expanded={open}>
+          <span className="absolute inset-2 rounded-full border border-white/15" />
+          {open ? <span className="text-2xl">×</span> : <img className="h-9 w-9 object-contain brightness-0 invert transition-transform duration-300 group-hover:scale-110" src="/favicon.svg" alt="AI assistant" />}
+        </button>
+
+        <a href="https://wa.me/917982764705?text=Hi%20GlobalWebDevs%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Chat with GlobalWebDevs on WhatsApp" title="Chat on WhatsApp" className="group relative grid h-16 w-16 place-items-center rounded-full bg-[#25D366] text-white shadow-[0_16px_38px_rgba(37,211,102,.28)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_20px_45px_rgba(37,211,102,.35)]">
+          <svg className="h-9 w-9 fill-current" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16.04 3.2A12.74 12.74 0 0 0 5.1 22.55L3.2 28.8l6.42-1.68A12.77 12.77 0 1 0 16.04 3.2Zm0 23.25c-2 0-3.96-.54-5.67-1.57l-.41-.24-3.8 1 1.02-3.69-.26-.42a10.6 10.6 0 1 1 9.12 5Zm5.82-7.94c-.32-.16-1.89-.93-2.18-1.04-.29-.1-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.18.21-.37.24-.69.08-.32-.16-1.34-.49-2.55-1.57-.94-.84-1.58-1.88-1.76-2.2-.18-.32-.02-.49.14-.65.15-.15.32-.37.48-.55.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.63-.53-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66 0 1.57 1.15 3.09 1.31 3.3.16.21 2.26 3.45 5.48 4.84.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.89-.77 2.16-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37Z" />
+          </svg>
+        </a>
+      </div>
     </div>
   )
 }
