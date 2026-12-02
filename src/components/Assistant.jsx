@@ -21,7 +21,7 @@ function getAnswer(question) {
   if (/start|contact|consultation|hire|begin/.test(text)) return 'Use the Contact Us page to share your project, preferred service and phone number. We will review it and reply with clear next steps.'
   if (/service|offer|provide/.test(text)) return 'We offer Website Development, Custom Web Apps, AI Integration, Domain Purchase and Hosting services.'
 
-  return 'Sorry, I do not have enough information to answer that question. Please call/message us at +91 7982764705 for direct assistance.'
+  return 'Sorry, I do not have enough information to answer that question. Email support.globalwebdevs@gmail.com or call/message us at +91 7982764705 for direct assistance.'
 }
 
 export default function Assistant() {

@@ -15,6 +15,7 @@ export default function Footer() {
           <a className="transition hover:text-[#b7a4ef]" href="#contact-us">Contact us</a>
           <a className="transition hover:text-[#b7a4ef]" href="#privacy-policy">Privacy Policy</a>
           <a className="transition hover:text-[#b7a4ef]" href="#terms-and-conditions">Terms &amp; Conditions</a>
+          <a className="transition hover:text-[#b7a4ef]" href="mailto:support.globalwebdevs@gmail.com">Email us</a>
         </nav>
       </div>
     </footer>

@@ -11,6 +11,7 @@ export default function ContactPage() {
             <p className="mb-6 max-w-md leading-8 text-[#666579]">Tell us about your website, web application or digital product. We will review your requirements and reply with clear next steps.</p>
             <div className="grid gap-4 border-t border-[#c9c3df] pt-6">
               <a className="font-bold" href="tel:+917982764705">Call/message us at +91 7982764705</a>
+              <a className="font-bold text-[#7252d6]" href="mailto:support.globalwebdevs@gmail.com">support.globalwebdevs@gmail.com</a>
               <address className="not-italic leading-7 text-[#666579]">A-16C, Block C, Molarband Extension,<br />Badarpur, New Delhi, Delhi 110044</address>
             </div>
           </div>
