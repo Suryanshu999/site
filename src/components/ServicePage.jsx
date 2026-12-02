@@ -49,6 +49,16 @@ export const services = {
     benefits: ['Faster customer and team responses', 'Reduced repetitive manual work', 'More useful digital experiences', 'Secure integration with existing systems'],
     faqs: [['What AI tools can you integrate?', 'We can integrate chat assistants, AI APIs, document search, lead qualification, content workflows and custom automation into websites and applications.'], ['Can AI use our own business data?', 'Yes. We can connect AI features to approved business documents, databases or knowledge bases with access controls and response safeguards.']],
   },
+  'e-commerce-website': {
+    title: 'E-Commerce Website',
+    eyebrow: 'Turn browsing into buying',
+    description: 'Conversion-focused online stores with secure payments, easy product management and a smooth shopping experience.',
+    overview: 'We design and develop fast, secure e-commerce websites that make it easy for customers to discover products, complete checkout and trust your brand. Our builds can include payment gateways, inventory management, order workflows, customer accounts and integrations with the tools you already use.',
+    includes: ['Custom storefront design', 'Product and inventory management', 'Secure payment gateway integration', 'Order and customer workflows'],
+    process: ['Define products and customer journeys', 'Design the storefront and shopping flow', 'Develop, integrate and test checkout', 'Launch and optimize for growth'],
+    benefits: ['A polished, trustworthy shopping experience', 'Easy product and order management', 'Secure payment and checkout flows', 'Mobile-first performance and conversion'],
+    faqs: [['What e-commerce platforms can you build with?', 'We can build a custom store or implement a suitable platform based on your catalogue, integration, scalability and budget requirements.'], ['Can you integrate local or international payments?', 'Yes. We can integrate payment providers and configure secure checkout flows for the markets and payment methods you need.']],
+  },
 }
 
 export default function ServicePage({ slug }) {

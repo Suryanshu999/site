@@ -37,6 +37,7 @@ export default function Navbar() {
     ['Domain Purchase', '#service/domain-purchase'],
     ['Hosting', '#service/hosting'],
     ['AI Integration', '#service/ai-integration'],
+    ['E-Commerce Website', '#service/e-commerce-website'],
   ]
 
   return (

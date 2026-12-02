@@ -46,6 +46,7 @@ function App() {
         'domain-purchase': 'Domain Purchase and Setup',
         'hosting': 'Website Hosting Services',
         'ai-integration': 'AI Integration for Websites and Apps',
+        'e-commerce-website': 'E-Commerce Website Development',
       }
       let title = 'Best Delhi NCR Website Development Company | GlobalWebDevs'
       let description = 'GlobalWebDevs is a Delhi NCR website development company creating fast, responsive and conversion-focused websites and digital products.'

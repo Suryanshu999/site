@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 
 const initialMessages = [
-  { role: 'assistant', text: 'Hi! I can help with our website development, custom app, AI, domain and hosting services.' },
+  { role: 'assistant', text: 'Hi! I am GlobalWebDevs Assistant, here to help you with our website development, custom app, AI, domain and hosting services.' },
 ]
 
 const quickQuestions = ['What services do you offer?', 'How much does a website cost?', 'Can you integrate AI?', 'How do I start a project?']
@@ -13,7 +13,7 @@ function getAnswer(question) {
   if (/ai|artificial intelligence|assistant|automation|chatbot/.test(text)) return 'We provide AI integration for chat assistants, business automation, document search and third-party AI APIs. We can connect approved business data and create secure workflows for your website or application.'
   if (/domain|dns|ssl|email setup/.test(text)) return 'We help with domain name selection, purchase support, DNS configuration, SSL setup and domain connections. We can also guide you through professional email setup.'
   if (/hosting|host|server|maintenance|backup/.test(text)) return 'We provide hosting setup, SSL, deployment and backup planning. Hosting requirements are selected based on your website or application, expected traffic and technical stack.'
-  if (/custom app|web app|portal|dashboard|application/.test(text)) return 'We build custom web applications such as dashboards, client portals, booking systems and internal tools. We can also integrate APIs and existing business systems.'
+  if (/custom app|web app|portal|dashboard|application|e-commerce|online store/.test(text)) return 'We build custom web applications such as dashboards, client portals, booking systems, internal tools and e-commerce stores. We can also integrate APIs and existing business systems.'
   if (/cost|price|pricing|budget|quote/.test(text)) return 'Pricing depends on the number of pages or features, design needs, integrations, hosting and timeline. Use the contact form to share your requirements for a tailored quote.'
   if (/time|timeline|long|duration|delivery/.test(text)) return 'A standard website usually takes several weeks. Custom applications or integrations may take longer based on scope, testing and third-party integrations.'
   if (/website|web development|site|redesign|existing/.test(text)) return 'Our website development service includes custom responsive implementation, performance optimization, contact forms, integrations and SEO-ready structure. We can also improve or rebuild an existing website.'

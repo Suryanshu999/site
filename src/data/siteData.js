@@ -8,6 +8,7 @@ import commaHomePreview from '../assets/commahome-preview.png'
 export const services = [
   { icon: '↗', title: 'Website development', text: 'Fast, secure and scalable websites built for performance and growth.' },
   { icon: '◫', title: 'Custom web apps', text: 'Purpose-built applications engineered around your business workflows.' },
+  { icon: '▣', title: 'E-Commerce Website', text: 'Conversion-focused online stores with secure checkout, inventory and payment management.' },
   { icon: '☁', title: 'Domain & hosting', text: 'Domain setup, SSL, reliable hosting and ongoing maintenance support.' },
   { icon: '✦', title: 'AI integration', text: 'AI assistants, automation and intelligent workflows integrated into your digital products.' },
 ]

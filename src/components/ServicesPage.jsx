@@ -6,6 +6,7 @@ const icons = {
   'domain-purchase': '◎',
   'hosting': '☁',
   'ai-integration': '✦',
+  'e-commerce-website': '▣',
 }
 
 export default function ServicesPage() {
