@@ -1,4 +1,4 @@
-import logoIcon from '../assets/globalwebdevs_icon_only_transparent.png'
+import logo from '../assets/GlobalWebDevs Purple Logo.png'
 
 const socialLinks = [
   {
@@ -29,7 +29,7 @@ export default function Footer() {
     <footer className="min-h-[120px] bg-[#1f1f2f] text-white">
       <div className="mx-auto flex min-h-[150px] w-[calc(100%-32px)] max-w-[1180px] flex-col items-center justify-center gap-5 text-center md:min-h-[150px] md:w-[calc(100%-48px)] md:flex-row md:justify-between md:text-left">
         <a className="flex h-12 shrink-0 items-center justify-center gap-2 md:justify-start" href="#top" aria-label="GlobalWebDevs back to top">
-          <img className="h-11 w-11 object-contain" src={logoIcon} alt="" />
+          <img className="h-11 w-11 object-contain" src={logo} alt="" />
           <span className="font-[Manrope] text-lg font-extrabold tracking-[-1px] text-white"><span className="text-[#b7a4ef]">Global</span>WebDevs</span>
         </a>
 
