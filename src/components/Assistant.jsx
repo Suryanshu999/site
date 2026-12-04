@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 
 const initialMessages = [
-  { role: 'assistant', text: 'Hi! I am GlobalWebDevs Assistant, here to help you with our website development, custom app, AI, domain and hosting services.' },
+  { role: 'assistant', text: 'Hi! I am GlobalWebDevs Assistant, here to help you with our website development, custom app, AI, automation, domain and hosting services.' },
 ]
 
 const quickQuestions = ['What services do you offer?', 'How much does a website cost?', 'Can you integrate AI?', 'How do I start a project?']
@@ -10,7 +10,8 @@ function getAnswer(question) {
   const text = question.toLowerCase()
 
   if (/hello|hi\b|hey/.test(text)) return 'Hello! Tell me what you are planning to build, and I will help you choose the right service.'
-  if (/ai|artificial intelligence|assistant|automation|chatbot/.test(text)) return 'We provide AI integration for chat assistants, business automation, document search and third-party AI APIs. We can connect approved business data and create secure workflows for your website or application.'
+  if (/ai|artificial intelligence|assistant|chatbot/.test(text)) return 'We provide AI integration for chat assistants, business automation, document search and third-party AI APIs. We can connect approved business data and create secure workflows for your website or application.'
+  if (/automation|workflow|repetitive|approve|notification|crm|data entry/.test(text)) return 'Our Business Automation service connects websites, forms, apps and third-party tools to automate enquiries, approvals, reporting, notifications and recurring operational tasks.'
   if (/domain|dns|ssl|email setup/.test(text)) return 'We help with domain name selection, purchase support, DNS configuration, SSL setup and domain connections. We can also guide you through professional email setup.'
   if (/hosting|host|server|maintenance|backup/.test(text)) return 'We provide hosting setup, SSL, deployment and backup planning. Hosting requirements are selected based on your website or application, expected traffic and technical stack.'
   if (/custom app|web app|portal|dashboard|application|e-commerce|online store/.test(text)) return 'We build custom web applications such as dashboards, client portals, booking systems, internal tools and e-commerce stores. We can also integrate APIs and existing business systems.'
@@ -19,7 +20,7 @@ function getAnswer(question) {
   if (/website|web development|site|redesign|existing/.test(text)) return 'Our website development service includes custom responsive implementation, performance optimization, contact forms, integrations and SEO-ready structure. We can also improve or rebuild an existing website.'
   if (/portfolio|project|work/.test(text)) return 'You can view top projects on the Portfolio page. We have work across AI platforms, lifestyle brands, interior design and architecture.'
   if (/start|contact|consultation|hire|begin/.test(text)) return 'Use the Contact Us page to share your project, preferred service and phone number. We will review it and reply with clear next steps.'
-  if (/service|offer|provide/.test(text)) return 'We offer Website Development, Custom Web Apps, AI Integration, Domain Purchase and Hosting services.'
+  if (/service|offer|provide/.test(text)) return 'We offer Website Development, Custom Web Apps, AI Integration, Business Automation, Domain Purchase and Hosting services.'
 
   return 'Sorry, I do not have enough information to answer that question. Email support.globalwebdevs@gmail.com or call/message us at +91 7982764705 for direct assistance.'
 }

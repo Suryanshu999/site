@@ -27,7 +27,7 @@ function App() {
     const updateRoute = () => {
       const serviceMatch = window.location.hash.match(/^#service\/([a-z-]+)$/)
       const descriptions = {
-        '#services': 'Explore website development, custom web apps, domain, hosting and AI integration services for growing Delhi NCR businesses.',
+        '#services': 'Explore website development, custom web apps, business automation, domain, hosting and AI integration services for growing Delhi NCR businesses.',
         '#portfolio': 'View GlobalWebDevs website development and digital product projects for businesses across industries.',
         '#about': 'Learn about GlobalWebDevs, a Delhi NCR website development company focused on strategy, design and dependable engineering.',
         '#contact-us': 'Discuss your website or web application project with GlobalWebDevs. Request a free consultation.',
@@ -46,6 +46,7 @@ function App() {
         'domain-purchase': 'Domain Purchase and Setup',
         'hosting': 'Website Hosting Services',
         'ai-integration': 'AI Integration for Websites and Apps',
+        'business-automation': 'Business Automation Services',
         'e-commerce-website': 'E-Commerce Website Development',
       }
       let title = 'Best Delhi NCR Website Development Company | GlobalWebDevs'

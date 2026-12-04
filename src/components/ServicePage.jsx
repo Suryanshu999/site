@@ -49,6 +49,16 @@ export const services = {
     benefits: ['Faster customer and team responses', 'Reduced repetitive manual work', 'More useful digital experiences', 'Secure integration with existing systems'],
     faqs: [['What AI tools can you integrate?', 'We can integrate chat assistants, AI APIs, document search, lead qualification, content workflows and custom automation into websites and applications.'], ['Can AI use our own business data?', 'Yes. We can connect AI features to approved business documents, databases or knowledge bases with access controls and response safeguards.']],
   },
+  'business-automation': {
+    title: 'Business Automation',
+    eyebrow: 'Save time and reduce manual work',
+    description: 'Practical automation for enquiries, approvals, reporting, notifications and repetitive business operations.',
+    overview: 'We design and build business automation systems that connect your websites, apps, forms and tools. From lead routing and document workflows to scheduled reports and internal notifications, we remove repetitive tasks and help your team operate faster with fewer errors.',
+    includes: ['Workflow and process automation', 'CRM and form integrations', 'Scheduled reports and notifications', 'API and third-party tool connections'],
+    process: ['Map repetitive tasks and bottlenecks', 'Design the automated workflow', 'Build integrations and safeguards', 'Test, launch and monitor results'],
+    benefits: ['Less manual data entry', 'Faster response and approval times', 'Consistent, repeatable processes', 'Better visibility across connected systems'],
+    faqs: [['What can you automate?', 'We can automate lead follow-ups, form handling, approvals, notifications, reporting, data transfers, CRM updates and other recurring operational tasks.'], ['Can automation connect with our existing tools?', 'Yes. We can integrate websites and applications with CRMs, email platforms, spreadsheets, databases and third-party APIs.']],
+  },
   'e-commerce-website': {
     title: 'E-Commerce Website',
     eyebrow: 'Turn browsing into buying',
@@ -72,7 +82,7 @@ export default function ServicePage({ slug }) {
             <span className="mb-4 block text-[11px] font-extrabold uppercase tracking-[.16em] text-[#7252d6]">{service.eyebrow}</span>
             <h1 className="mb-6 font-[Manrope] text-5xl leading-[1.02] font-extrabold tracking-[-3px] md:text-[68px]">{service.title}</h1>
             <p className="mb-8 max-w-[620px] text-lg leading-8 text-[#666579]">{service.description}</p>
-            <a className="inline-flex min-h-14 items-center gap-6 rounded-full bg-[#15152a] px-5 py-3 font-bold text-white" href="#contact">Request a consultation <span className="grid h-8 w-8 place-items-center rounded-full bg-white text-[#15152a]">↗</span></a>
+            <a className="inline-flex min-h-14 items-center gap-6 rounded-full bg-[#15152a] px-5 py-3 font-bold text-white" href="#contact-us">Request a consultation <span className="grid h-8 w-8 place-items-center rounded-full bg-white text-[#15152a]">↗</span></a>
           </div>
           <div className="rounded-[20px] bg-white p-7 shadow-[0_28px_70px_rgba(82,69,130,.12)]" data-reveal>
             <span className="mb-5 block text-xs font-extrabold uppercase tracking-[.14em] text-[#7252d6]">What's included</span>

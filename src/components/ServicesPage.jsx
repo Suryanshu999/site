@@ -6,6 +6,7 @@ const icons = {
   'domain-purchase': '◎',
   'hosting': '☁',
   'ai-integration': '✦',
+  'business-automation': '↻',
   'e-commerce-website': '▣',
 }
 
@@ -16,7 +17,7 @@ export default function ServicesPage() {
         <div className="mb-12 max-w-[760px]" data-reveal>
           <span className="mb-4 block text-[11px] font-extrabold uppercase tracking-[.16em] text-[#7252d6]">Our services</span>
           <h1 className="mb-6 font-[Manrope] text-5xl leading-[1.02] font-extrabold tracking-[-3px] md:text-[68px]">Digital services built for growth</h1>
-          <p className="max-w-[650px] text-lg leading-8 text-[#666579]">Explore our complete range of website development, custom applications, AI integration, domain and hosting services.</p>
+          <p className="max-w-[650px] text-lg leading-8 text-[#666579]">Explore our complete range of website development, custom applications, AI and business automation, domain and hosting services.</p>
         </div>
 
         <div className="grid border-y border-[#dedde5] md:grid-cols-2">

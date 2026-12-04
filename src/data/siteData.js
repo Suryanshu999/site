@@ -11,6 +11,7 @@ export const services = [
   { icon: '▣', title: 'E-Commerce Website', text: 'Conversion-focused online stores with secure checkout, inventory and payment management.' },
   { icon: '☁', title: 'Domain & hosting', text: 'Domain setup, SSL, reliable hosting and ongoing maintenance support.' },
   { icon: '✦', title: 'AI integration', text: 'AI assistants, automation and intelligent workflows integrated into your digital products.' },
+  { icon: '↻', title: 'Business automation', text: 'Automate repetitive tasks, approvals, enquiries and integrations to save time and improve operations.' },
 ]
 
 export const projects = [
