@@ -12,6 +12,11 @@ export default function AboutPage() {
           <div>
             <p className="mb-5 text-xl leading-9 text-[#4f4e60]">GlobalWebDevs is a digital studio for ambitious brands and growing businesses.</p>
             <p className="leading-8 text-[#666579]">We combine strategy and modern website development to create clear, purposeful and dependable digital experiences. Our process stays close, collaborative and straightforward—from the first conversation to launch day.</p>
+
+            <article className="mt-8 border-l-2 border-[#7252d6] pl-5" data-reveal>
+              <span className="mb-2 block text-[11px] font-extrabold uppercase tracking-[.16em] text-[#7252d6]">Meet the Founder</span>
+              <p className="leading-7 text-[#666579]">A full-stack MERN developer and AI enthusiast, our founder builds scalable, end-to-end web applications and practical ML prototypes. With hands-on experience, they create responsive interfaces from design mockups, develop reliable backend APIs and troubleshoot frontend and backend issues. They bring a strong foundation in problem-solving, Git workflows and RESTful API design to every GlobalWebDevs project.</p>
+            </article>
           </div>
         </div>
 
