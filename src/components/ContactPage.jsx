@@ -20,7 +20,7 @@ export default function ContactPage() {
         <div className="mt-12 overflow-hidden rounded-[16px] border border-[#c9c3df] bg-white shadow-[0_18px_45px_rgba(67,57,105,.10)]" data-reveal>
           <iframe
             className="h-[380px] w-full border-0"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d219.15274394278532!2d77.31389472092485!3d28.496289359044006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce6e1eacbeadb%3A0x63d3ffe85e5c6ee5!2sA-16C%2C%20Block%20C%2C%20Molarband%20Extension%2C%20Badarpur%2C%20New%20Delhi%2C%20Delhi%20110044!5e0!3m2!1sen!2sin!4v1796101466187!5m2!1sen!2sin"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d876.611315981235!2d77.31324266954053!3d28.496248398483736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce7b36eea46e7%3A0xdd1fde4a87dea75a!2sGlobal%20Web%20Devs!5e0!3m2!1sen!2sin!4v1796464095761!5m2!1sen!2sin"
             title="GlobalWebDevs location"
             loading="lazy"
             allowFullScreen
