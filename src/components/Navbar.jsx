@@ -44,7 +44,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 h-[84px] border-b border-[#15152a]/7 bg-[#fbfaf7]/95 backdrop-blur-xl">
       <nav className="mx-auto flex h-full w-[calc(100%-40px)] max-w-[1180px] items-center justify-between" aria-label="Main navigation">
-        <a className="flex h-14 shrink-0 items-center gap-2" href="#top" aria-label="GlobalWebDevs home">
+        <a className="flex h-16 shrink-0 items-center gap-2" href="#top" aria-label="GlobalWebDevs home">
           <img className="h-full w-full object-contain" src={logo} alt="" />
         </a>
         <button className="grid h-11 w-11 place-items-center rounded-full text-2xl md:hidden" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="primary-navigation" aria-label="Toggle menu">☰</button>

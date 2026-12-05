@@ -26,14 +26,14 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="min-h-[120px] bg-[#1f1f2f] text-white">
-      <div className="mx-auto flex min-h-[150px] w-[calc(100%-32px)] max-w-[1180px] flex-col items-center justify-center gap-5 text-center md:min-h-[150px] md:w-[calc(100%-48px)] md:flex-row md:justify-between md:text-left">
-        <a className="flex h-12 shrink-0 items-center justify-center gap-2 md:justify-start" href="#top" aria-label="GlobalWebDevs back to top">
-          <img className="h-[60px] w-[220px] object-contain md:h-[80px] md:w-[280px]" src={logo} alt="" />
+    <footer className="bg-[#1f1f2f] text-white">
+      <div className="mx-auto flex w-[calc(100%-32px)] max-w-[1180px] flex-col items-center gap-7 py-8 text-center md:grid md:w-[calc(100%-48px)] md:min-h-[150px] md:grid-cols-[250px_1fr_250px] md:items-center md:py-6">
+        <a className="flex shrink-0 items-center justify-center md:justify-start" href="#top" aria-label="GlobalWebDevs back to top">
+          <img className="h-[70px] w-[220px] object-contain md:h-[76px] md:w-[250px]" src={logo} alt="" />
         </a>
 
-        <div className="flex flex-col items-center gap-4 md:mx-auto md:items-center">
-          <nav className="flex flex-wrap items-center justify-center gap-5 text-xs font-semibold" aria-label="Footer navigation">
+        <div className="col-start-2 flex flex-col items-center gap-4">
+          <nav className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-semibold" aria-label="Footer navigation">
             <a className="transition hover:text-[#b7a4ef]" href="#services">Services</a>
             <a className="transition hover:text-[#b7a4ef]" href="#portfolio">Portfolio</a>
             <a className="transition hover:text-[#b7a4ef]" href="#about">About us</a>
@@ -43,7 +43,7 @@ export default function Footer() {
             <a className="transition hover:text-[#b7a4ef]" href="mailto:support.globalwebdevs@gmail.com">Email us</a>
           </nav>
 
-          <div className="flex items-center justify-center gap-3" aria-label="Social media links">
+          <div className="flex items-center gap-3" aria-label="Social media links">
             {socialLinks.map((social) => (
               <a
                 key={social.name}
